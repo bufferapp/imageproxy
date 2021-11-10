@@ -2,8 +2,8 @@ name: safeimage
 namespace: buffer
 deploymentUrl: "safeimage.buffer.com"
 chart: "buffercharts/buffer-service"
-chartVersion: "1.2.0"
-cdEnabled: true
+chartVersion: "1.2.3"
+cdEnabled: false
 cdBranchEnabled: true
 dockerfile: Dockerfile
 channel: svc-images
